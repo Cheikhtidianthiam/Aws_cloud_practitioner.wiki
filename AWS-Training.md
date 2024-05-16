@@ -1,10 +1,5 @@
-![image](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/assets/88273623/484b8a0d-9c98-4a8f-9c6f-1ea48f8da92f)
-[Allocating Elastic IP and Associating it to EC2 Instance.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335894/Allocating.Elastic.IP.and.Associating.it.to.EC2.Instance.docx)
-[Create EC2 Instance and Connect to a windows machine using RDC.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335895/Create.EC2.Instance.and.Connect.to.a.windows.machine.using.RDC.docx)
-[Create, Stop, Start, Reboot and Terminate an EC2 instance.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335896/Create.Stop.Start.Reboot.and.Terminate.an.EC2.instance.docx)
-[Creating AMI From EC2 Instance.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335897/Creating.AMI.From.EC2.Instance.docx)
-[IAM.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335898/IAM.docx)
-[Introduction to Amazon Elastic Container Service (ECS).docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335899/Introduction.to.Amazon.Elastic.Container.Service.ECS.docx)
-[Introduction to AWS Elastic Load Balancing.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335900/Introduction.to.AWS.Elastic.Load.Balancing.docx)
-[Upgrading and Downgrading an EC2 Instance Type.docx](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/files/15335901/Upgrading.and.Downgrading.an.EC2.Instance.Type.docx)
+
+
+![image](https://github.com/Cheikhtidianthiam/Aws_cloud_practitioner/assets/88273623/8da05dae-5784-4911-8716-402bb66c948f)
+
 
